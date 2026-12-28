@@ -147,5 +147,3 @@ Before sharing the project, exclude local secrets, real attendee data, SQL backu
 ## Third-party credits
 
 `tickets.js` bundles **jsQR 1.4.0** by Cosmo Wolfe and contributors (Apache 2.0) and **qrcode-generator 2.0.4** by Kazuhiko Arase (MIT). Their licence notices are included in the file.
-#   G a t h e r - E v e n t - M a n a g e m e n t - S y s t e m  
- 
