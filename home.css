@@ -1,0 +1,321 @@
+body {
+  padding-bottom: 0
+}
+
+.links,
+footer,
+.organise,
+.card-top,
+.active-filter {
+  display: flex;
+  align-items: center;
+  gap: 26px
+}
+
+.links {
+  margin-right: 14px;
+  color: var(--muted)
+}
+
+.links [aria-current] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 9px
+}
+
+#contact a,
+.active-filter a {
+  color: var(--accent)
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  justify-content: space-between;
+  margin-top: 26px;
+  padding: clamp(32px, 4.4vw, 60px) 5%;
+  border-radius: 18px;
+  background: #f7f7f7
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 74%;
+  width: 34%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #e5e5e5;
+  box-shadow: 0 0 0 36px #eeeeee, 0 0 0 74px #f2f2f2
+}
+
+.hero small {
+  display: flex;
+  gap: 10px;
+  align-items: center
+}
+
+.hero small::before {
+  content: "";
+  background: var(--accent);
+  width: 24px;
+  height: 1px
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6.2vw, 80px);
+  line-height: .97;
+  margin: 20px 0 18px;
+  letter-spacing: -.055em
+}
+
+.hero h1 span {
+  color: var(--accent)
+}
+
+.hero p {
+  max-width: 385px;
+  margin-bottom: 26px;
+  color: #43584b;
+  font-size: 17px
+}
+
+.hero img {
+  display: block;
+  width: 42%;
+  filter: var(--art);
+  transform: rotate(-4deg)
+}
+
+section {
+  scroll-margin-top: 18px
+}
+
+.card-top,
+.organise {
+  justify-content: space-between
+}
+
+.card-top {
+  gap: 10px
+}
+
+.card-top time {
+  white-space: nowrap
+}
+
+.card-top small {
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+  font-weight: 500
+}
+
+.active-filter {
+  margin-bottom: 18px;
+  font-size: 15px
+}
+
+.venue {
+  margin-top: 6px
+}
+
+.venue svg,
+.categories svg {
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px
+}
+
+.categories a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 21px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 15px;
+  background: white
+}
+
+.categories a:hover,
+.categories a[aria-current] {
+  background: var(--wash);
+  border-color: #9ab8a6;
+  text-decoration: none
+}
+
+.categories svg {
+  width: 23px;
+  height: 23px;
+  flex: none;
+  color: var(--accent)
+}
+
+.categories span {
+  margin-left: auto;
+  color: var(--accent)
+}
+
+.organise {
+  margin: 56px 0;
+  padding: 4%;
+  background: #163e31;
+  color: white;
+  border-radius: 16px
+}
+
+.organise p {
+  color: #d8e6dd
+}
+
+.organise .btn {
+  background: #eff6ee;
+  color: #143b2e;
+  white-space: nowrap
+}
+
+.organise .btn:hover {
+  background: #d7e9da
+}
+
+.info {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 8%;
+  padding: 0 1%
+}
+
+.info p {
+  line-height: 1.7
+}
+
+#contact a {
+  display: inline-block;
+  margin-top: 12px
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+  margin-top: 52px;
+  flex-wrap: wrap;
+  font-size: 14px
+}
+
+footer>span {
+  color: var(--muted)
+}
+
+@media(max-width:1050px) {
+  .categories {
+    grid-template-columns: repeat(2, 1fr)
+  }
+}
+
+@media(max-width:850px) {
+  nav {
+    gap: 16px
+  }
+
+  .links {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: space-between;
+    margin: 0;
+    gap: 8px
+  }
+
+  .hero {
+    gap: 12px
+  }
+
+  .organise {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px
+  }
+}
+
+@media(max-width:700px) {
+  .hero {
+    display: block;
+    padding: 30px 7% 16px;
+    margin-top: 18px
+  }
+
+  .hero::before {
+    width: 56%;
+    left: 52%;
+    top: 85%
+  }
+
+  .hero img {
+    width: 68%;
+    max-width: 224px;
+    margin: 10px auto 0
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 10.2vw, 58px)
+  }
+
+  .hero p {
+    font-size: 16px;
+    margin-bottom: 20px
+  }
+
+  .info {
+    grid-template-columns: 1fr;
+    gap: 26px
+  }
+
+  .organise {
+    margin: 32px 0
+  }
+
+  footer {
+    gap: 14px
+  }
+
+  footer .brand {
+    flex-basis: 100%
+  }
+}
+
+@media(max-width:550px) {
+  .categories {
+    grid-template-columns: 1fr;
+    gap: 10px
+  }
+
+  .categories a {
+    padding: 15px
+  }
+
+  nav {
+    gap: 14px 8px
+  }
+
+  nav button,
+  nav .dark {
+    padding: 9px 10px
+  }
+
+  #upcoming .row h2 {
+    font-size: clamp(24px, 6.8vw, 30px)
+  }
+}

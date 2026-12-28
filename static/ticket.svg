@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340">
+<defs>
+<pattern id="bars" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h16v3H0zm0 5h16v1H0zm0 4h16v5H0z" fill="#1b1931"/></pattern>
+<path id="pass" d="M-158-91H158Q172-91 172-77V-17a17 17 0 0 0 0 34V77Q172 91 158 91H-158Q-172 91-172 77V17a17 17 0 0 0 0-34V-77Q-172-91-158-91Z"/>
+</defs>
+<g stroke="#1b1931" stroke-width="3" stroke-linejoin="round">
+<g transform="translate(230 166) rotate(12)"><use href="#pass" fill="#6443dd"/><path d="M-145 67H145V-67H-145Z" fill="none" stroke="#baaaff"/></g>
+<g transform="translate(225 173) rotate(-13)">
+<use href="#pass" y="8" fill="#1b1931"/><use href="#pass" fill="#ffdc64"/>
+<path d="M94-91V91" stroke-dasharray="7 6"/>
+<path d="M110-67h43V67h-43z" stroke="none" fill="url(#bars)"/>
+<rect x="-140" y="-55" width="116" height="114" rx="15" fill="#fffdf6"/>
+<path d="M-140-20H-24M-112-65V-43M-52-65V-43" stroke-width="7" stroke-linecap="round"/>
+<path d="m-104 18 16 16 29-32" stroke-width="10" stroke="#6340df" fill="none" stroke-linecap="round"/>
+<path d="M0-43H66M0-24H46M0 42H66" stroke-width="7"/>
+</g>
+<path d="M362 10Q362 60 410 65Q364 69 362 116Q355 69 312 65Q357 59 362 10Z" fill="#ff947b"/>
+<path d="M45 34v55M18 62h54M25 43l39 39M25 82l39-39" stroke-width="6"/>
+<circle cx="415" cy="225" r="11" fill="#fff"/>
+</g></svg>

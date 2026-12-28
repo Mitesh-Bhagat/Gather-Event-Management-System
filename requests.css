@@ -1,0 +1,367 @@
+.gather-nav {
+  flex-wrap: wrap;
+  gap: 12px 20px
+}
+
+.requests {
+  margin: 18px auto 0;
+  overflow-wrap: anywhere
+}
+
+.requests h1 {
+  font-size: clamp(30px, 4vw, 46px);
+  letter-spacing: -.048em;
+  line-height: 1.12;
+  margin: 10px 0
+}
+
+.requests .welcome,
+.requests .heading,
+.requests .actions,
+.requests .tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px
+}
+
+.requests .welcome,
+.requests .heading {
+  justify-content: space-between
+}
+
+.requests .welcome {
+  padding: clamp(24px, 4vw, 44px);
+  background: var(--wash);
+  border-radius: var(--radius)
+}
+
+.requests .counts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 22px 0
+}
+
+.requests .counts a,
+.requests .queue {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius)
+}
+
+.requests .counts a {
+  padding: 22px;
+  font-size: 15px;
+  color: var(--muted)
+}
+
+.requests .counts a:hover {
+  border-color: var(--accent)
+}
+
+.requests .counts strong {
+  font: normal 40px/1 var(--serif);
+  margin-top: 12px;
+  color: var(--ink)
+}
+
+.requests .row {
+  flex-wrap: wrap;
+  gap: 12px
+}
+
+.requests .row h2 {
+  font-size: clamp(22px, 3vw, 28px)
+}
+
+.requests .queue-head,
+.requests .queue-item {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr) 110px 105px 84px;
+  gap: 18px;
+  align-items: center;
+  padding: 18px 22px;
+  font-size: 15px
+}
+
+.requests .queue-head {
+  background: var(--wash);
+  color: var(--accent);
+  font-weight: 600;
+  border-radius: var(--radius) var(--radius) 0 0
+}
+
+.requests .queue-item+.queue-item {
+  border-top: 1px solid var(--line)
+}
+
+.requests .queue-item div>span:not(.state, .mobile-label) {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 3px
+}
+
+.requests .queue-item a,
+.requests .tools a {
+  color: var(--accent)
+}
+
+.requests .mobile-label {
+  display: none
+}
+
+.requests .state {
+  display: inline-block;
+  border-radius: var(--radius);
+  padding: 5px 12px;
+  font-weight: bold;
+  font-size: 13px
+}
+
+.requests .Pending {
+  background: #fff1c4;
+  color: #7b500c
+}
+
+.requests .Approved,
+.requests [role=status] {
+  background: #e1f7ea;
+  color: #106344
+}
+
+.requests .Rejected,
+.requests .reject,
+.requests [role=alert] {
+  background: #ffe9e7;
+  color: #93243b
+}
+
+.requests .reject:hover {
+  background: #ffdbd7
+}
+
+.requests .tools input {
+  flex: 1;
+  min-width: min(290px, 100%);
+  margin: 0;
+  height: 48px
+}
+
+.requests .tools select {
+  background: white;
+  height: 48px;
+  border: 1px solid var(--field);
+  border-radius: 9px;
+  font: inherit;
+  color: inherit;
+  padding: 0 16px
+}
+
+.requests .tools button {
+  padding: 12px 22px
+}
+
+.requests .result-count {
+  margin: 22px 0 12px
+}
+
+.requests .review {
+  display: block;
+  max-width: 860px;
+  margin: auto;
+  padding: clamp(20px, 4vw, 42px)
+}
+
+.requests .review dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--soft);
+  gap: 18px;
+  padding: 22px;
+  border-radius: 14px
+}
+
+.requests .review dt {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: bold
+}
+
+.requests .review dd {
+  margin: 4px 0 0
+}
+
+.requests .review h3,
+.requests .proposal h3 {
+  font-size: 20px;
+  margin-top: 22px
+}
+
+.requests .decision,
+.requests .proposal h3 {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 24px
+}
+
+.requests .actions {
+  margin-top: 20px
+}
+
+.requests .proposal {
+  max-width: 760px
+}
+
+.requests .proposal h1 {
+  font-size: clamp(27px, 4vw, 36px)
+}
+
+.requests .proposal textarea {
+  resize: vertical
+}
+
+.requests p[role] {
+  border-radius: 10px;
+  padding: 12px 16px
+}
+
+.requests .receipt {
+  background: white;
+  color: inherit
+}
+
+@media(max-width:920px) {
+  .requests .counts {
+    grid-template-columns: repeat(2, 1fr)
+  }
+
+  .requests .queue-head {
+    display: none
+  }
+
+  .requests .queue-item {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 20px
+  }
+
+  .requests .queue-item>div:nth-child(-n+3) {
+    grid-column: 1/-1
+  }
+
+  .requests .mobile-label {
+    display: inline
+  }
+}
+
+@media(max-width:700px) {
+  .gather-nav {
+    gap: 12px;
+    font-size: 14px
+  }
+
+  .requests .review dl {
+    grid-template-columns: 1fr
+  }
+
+  .requests .counts {
+    gap: 10px
+  }
+
+  .requests .counts a {
+    padding: 16px;
+    font-size: 14px
+  }
+
+  .requests .tools {
+    gap: 10px
+  }
+
+  .requests .tools input {
+    flex-basis: 100%
+  }
+
+  .requests .tools select {
+    padding: 0 8px
+  }
+
+  .requests .tools button {
+    padding: 12px
+  }
+
+  .requests .proposal input {
+    min-width: 0
+  }
+}
+
+.requests .welcome {
+  margin-top: 28px
+}
+
+.requests .welcome h1 {
+  margin-bottom: 0
+}
+
+.requests .actions input[type=checkbox] {
+  margin: 0
+}
+
+.requests .counts a:hover {
+  text-decoration: none;
+  background: var(--soft)
+}
+
+.requests .queue-head {
+  font-size: 13px
+}
+
+.requests .review h3,
+.requests .proposal h3 {
+  letter-spacing: -.02em
+}
+
+.requests .review details summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600
+}
+
+.requests .review code {
+  display: block;
+  margin-top: 12px;
+  word-break: break-all
+}
+
+.requests .tools select {
+  width: auto;
+  max-width: 100%;
+  font-size: 15px
+}
+
+.requests .proposal p {
+  font-size: 15px
+}
+
+.requests .proposal a {
+  color: var(--accent)
+}
+
+@media(max-width:700px) {
+  .gather-nav .brand {
+    flex-basis: 100%
+  }
+
+  .requests .tools select {
+    flex: auto
+  }
+
+  .requests .review dl {
+    padding: 15px
+  }
+
+  .requests .actions button {
+    flex: 1 0 min(100%, 180px)
+  }
+}
